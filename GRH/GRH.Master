@@ -1,0 +1,109 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="GRH.master.cs" Inherits="GRH.GRH" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <link href="Content/bootstrap.min.css" rel="stylesheet"/>
+    <link href="Content/bootstrap-theme.min.css" rel="stylesheet" />
+    <link href="Content/half-slider.css" rel="stylesheet"/>
+    <link href="Content/styles.css" rel="stylesheet" />
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="description" content="Web App Gestion des resources humaines"/>
+    <meta name="author" content="Marwane Bidamou"/>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+        <div class="container">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand active" href="index.aspx">G.R.H</a>
+            </div>
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav">
+                       <li class="dropdown">
+                          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"><i class="glyphicon glyphicon-user"></i>  Gestion Employé <span class="caret"></span></a>
+                          <ul class="dropdown-menu">
+                            <li><a href="Ajout_Employe.aspx">Ajouter Employé</a></li>
+                            <li><a href="#">Modifier Employé</a></li>
+                            <li><a href="#">Supprimer Employé</a></li>
+                            <li role="separator" class="divider"></li>
+                            <li><a href="#">Recherche Employé</a></li>
+                          </ul>
+                      </li>
+                    <li>
+                        <a href="Gestion_Service.aspx"><i class="glyphicon glyphicon-check"></i> Gestion Service</a>
+                    </li>
+                    <li>
+                        <a href="Gestion_Division.aspx"><i class="glyphicon glyphicon-flag"></i> Gestion Division</a>
+                    </li>
+                     <li>
+                        <a href="Gestion_Fonction.aspx"><i class="glyphicon  glyphicon-briefcase"></i> Gestion Fonction</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="glyphicon glyphicon-calendar"></i> Occuper Employe</a>
+                    </li>
+
+
+
+                </ul>
+            </div>
+            <!-- /.navbar-collapse -->
+        </div>
+        <!-- /.container -->
+    </nav>
+
+   
+
+ 
+    <!-- Page Content -->
+    <div class="container">
+
+
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        
+            </asp:ContentPlaceHolder>
+
+
+
+        <hr/>
+
+        <!-- Footer -->
+        <footer>
+            <div class="row">
+                <div class="col-lg-12">
+                    <p>Copyright &copy; Marwane Bidamou | Mini projet GRH 2017</p>
+                </div>
+            </div>
+            <!-- /.row -->
+        </footer>
+
+    </div>
+    <!-- /.container -->
+
+    <!-- jQuery -->
+    <script src="Scripts/jquery-3.1.1.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="Scripts/bootstrap.min.js"></script>
+
+    <!-- Script to Activate the Carousel -->
+
+
+
+</body>
+</html>

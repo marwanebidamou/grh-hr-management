@@ -1,0 +1,10 @@
+.vs/
+bin/
+obj/
+packages/
+*.suo
+*.user
+*.pfx
+client_secret*.json
+.DS_Store
+._*

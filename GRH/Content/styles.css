@@ -1,0 +1,17 @@
+﻿body {
+  padding-top: 60px;
+}
+body > .container{
+  padding-top: 40px;
+}
+.center_div{
+ 
+    display:block;    
+    margin-left:15%;
+    margin-right:15%;
+}
+.width_auto{
+    width:auto;
+    margin-left: 10%;
+    margin-right: 10%;
+}
